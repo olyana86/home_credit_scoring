@@ -200,6 +200,10 @@ build_and_save_model()
 
 Запуск Streamlit:
 
+**Онлайн-демо:** https://homecreditscoring-bkvwvy2sxesvvhg2qhovpx.streamlit.app
+
+Локальный запуск:
+
 ```bash
 streamlit run app/streamlit_app.py
 ```
