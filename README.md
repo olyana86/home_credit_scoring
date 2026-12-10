@@ -156,12 +156,15 @@ streamlit run app/streamlit_app.py
 ![Прирост от таблиц](reports/figures/cumulative_gain.png)
 
 **ROC-кривая:**
+
 ![ROC](reports/figures/roc_curve.png)
 
 **Precision-Recall кривая:**
+
 ![PR](reports/figures/pr_curve.png)
 
 **Матрица ошибок при пороге 15%:**
+
 ![Confusion matrix](reports/figures/confusion_matrix_15.png)
 
 **Топ-30 по SHAP-важности:**
