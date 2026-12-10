@@ -134,16 +134,41 @@ streamlit run app/streamlit_app.py
 
 ## Визуализация (reports/figures/)
 
-- *target_distribution.png* - распределение TARGET (дисбаланс 8.07%);
-- *corr_with_target.png* - топ-15 числовых признаков по |corr| с TARGET;
-- *ext_source_kde.png* - KDE *EXT_SOURCE_1/2/3* по TARGET;
-- *tables_profile.png* - профиль 6 таблиц (размер, глубина, разреженность);
-- *preprocessing_funnel.png* - воронка признаков (120 → 342);
-- *models_comparison.png* - сравнение моделей с полосой ± std;
-- *cumulative_gain.png* - прирост ROC-AUC от добавления таблиц;
-- *roc_curve.png*, *pr_curve.png*, *confusion_matrix_15.png* - ROC, PR, матрица ошибок при пороге 15%;
-- *top30_shap_importance.png* - топ-30 по SHAP-важности;
-- *shap_summary.png* - beeswarm: направление влияния признаков.
+**Распределение TARGET** — дисбаланс 8.07%:
+![Распределение TARGET](reports/figures/target_distribution.png)
+
+**Топ-15 числовых признаков по |corr| с TARGET:**
+![Корреляция с TARGET](reports/figures/corr_with_target.png)
+
+**KDE EXT_SOURCE_1/2/3 по TARGET:**
+![KDE EXT_SOURCE](reports/figures/ext_source_kde.png)
+
+**Профиль 6 таблиц (размер, глубина, разреженность):**
+![Профиль таблиц](reports/figures/tables_profile.png)
+
+**Воронка признаков (120 → 342):**
+![Воронка признаков](reports/figures/preprocessing_funnel.png)
+
+**Сравнение моделей с полосой ± std:**
+![Сравнение моделей](reports/figures/models_comparison.png)
+
+**Прирост ROC-AUC от добавления таблиц:**
+![Прирост от таблиц](reports/figures/cumulative_gain.png)
+
+**ROC-кривая:**
+![ROC](reports/figures/roc_curve.png)
+
+**Precision-Recall кривая:**
+![PR](reports/figures/pr_curve.png)
+
+**Матрица ошибок при пороге 15%:**
+![Confusion matrix](reports/figures/confusion_matrix_15.png)
+
+**Топ-30 по SHAP-важности:**
+![SHAP важность](reports/figures/top30_shap_importance.png)
+
+**SHAP summary (beeswarm):**
+![SHAP summary](reports/figures/shap_summary.png)
 
 ## Тесты
 
