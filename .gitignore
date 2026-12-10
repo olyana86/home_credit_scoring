@@ -1,0 +1,37 @@
+# данные (тяжёлые, не для git)
+data/raw/
+data/processed/
+*.csv
+
+# модели: коммитим для Streamlit Cloud
+# (preprocessing_pipeline.joblib, lightgbm_model.joblib,
+#  model_columns.joblib, feature_importance_shap.joblib, defaults.joblib)
+catboost_info/
+
+# виртуальное окружение
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit secrets (НЕ коммитить!)
+.streamlit/secrets.toml
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# отчёты (генерируются)
+reports/*.html
